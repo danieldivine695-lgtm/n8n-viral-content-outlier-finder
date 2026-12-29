@@ -1,0 +1,15 @@
+{
+  "name": "n8n-viral-content-outlier-finder",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Finds videos that beat a creator's normal views and writes original scripts from the approved ideas.",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "luxon": "^3.7.2"
+  }
+}
